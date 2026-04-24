@@ -1,0 +1,16 @@
+Diagnosis Report
+--------------------
+Crop Type: Tomato
+Disease Type: Tomato Mosaic Virus (Serious)
+Severity Score: 1.110
+Severity Level: Severe
+Confidence: 99.93%
+
+Conclusion
+The leaf exhibits visual symptoms consistent with Severe disease severity.
+
+LayerCAM Interpretation:
+result_60_1368/60_1368_stage0.jpg
+result_60_1368/60_1368_stage1.jpg
+result_60_1368/60_1368_stage2.jpg
+result_60_1368/60_1368_stage3.jpg

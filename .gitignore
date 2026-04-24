@@ -1,0 +1,16 @@
+# 忽略训练集和验证集图片文件夹
+# 这里的路径匹配你本地的 E:\... 路径后缀
+AgriculturalDisease_trainingset/
+AgriculturalDisease_validationset/
+images/
+
+# 忽略模型权重文件
+*.pth
+best_model_quick_test.pth
+severity_regression_best.pth
+student_best.pth
+
+# 忽略其他可能产生的缓存或大数据
+data/
+*.zip
+*.tar.gz

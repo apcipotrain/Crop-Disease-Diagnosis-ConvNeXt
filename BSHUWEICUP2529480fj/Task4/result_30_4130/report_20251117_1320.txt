@@ -1,0 +1,16 @@
+Diagnosis Report
+--------------------
+Crop Type: Pepper
+Disease Type: Pepper Healthy
+Severity Score: -0.001
+Severity Level: Healthy
+Confidence: 99.99%
+
+Conclusion
+The leaf exhibits visual symptoms consistent with Healthy disease severity.
+
+LayerCAM Interpretation:
+result_30_4130/30_4130_stage0.jpg
+result_30_4130/30_4130_stage1.jpg
+result_30_4130/30_4130_stage2.jpg
+result_30_4130/30_4130_stage3.jpg

@@ -1,0 +1,16 @@
+Diagnosis Report
+--------------------
+Crop Type: Corn
+Disease Type: Corn Southern Rust (General)
+Severity Score: 0.481
+Severity Level: Mild
+Confidence: 99.08%
+
+Conclusion
+The leaf exhibits visual symptoms consistent with Mild disease severity.
+
+LayerCAM Interpretation:
+result_12_3600/12_3600_stage0.jpg
+result_12_3600/12_3600_stage1.jpg
+result_12_3600/12_3600_stage2.jpg
+result_12_3600/12_3600_stage3.jpg
